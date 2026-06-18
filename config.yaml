@@ -1,0 +1,65 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# Conversation Facet Scorer — Configuration
+# ──────────────────────────────────────────────────────────────────────────────
+
+model:
+  # Backend: "ollama" | "transformers" | "openai_compatible"
+  backend: "ollama"
+
+  # Model name
+  #   Ollama:             "llama3:8b" | "qwen2:8b" | "mistral:7b"
+  #   Transformers:       "meta-llama/Meta-Llama-3-8B-Instruct"
+  #   OpenAI-compatible:  model name as required by the API
+  name: "llama3:8b"
+
+  # Inference parameters
+  temperature: 0.1        # Low = more deterministic scores
+  max_tokens: 2048
+
+  # OpenAI-compatible endpoint (used only when backend = "openai_compatible")
+  api_base: "http://localhost:11434/v1"
+  api_key: "ollama"       # Set via OPENAI_API_KEY env var if needed
+
+  # HuggingFace device (used only when backend = "transformers")
+  # "auto" lets accelerate choose GPU/CPU automatically
+  device: "auto"
+
+scoring:
+  # How many facets to send in a single LLM call (no one-shot)
+  batch_size: 20
+
+  # Score scale
+  score_min: 1
+  score_max: 5
+  score_labels:
+    1: "Very Low / Strongly Absent"
+    2: "Low / Slightly Present"
+    3: "Moderate / Somewhat Present"
+    4: "High / Mostly Present"
+    5: "Very High / Strongly Present"
+
+  # Maximum retries per batch on parse failure
+  max_retries: 2
+
+retrieval:
+  # If true, use semantic retrieval to select top-K facets per conversation.
+  # Enables support for 5000+ facets without changing the scorer.
+  enabled: true
+
+  # Number of facets to retrieve per conversation turn
+  top_k: 50
+
+  # Sentence-transformer model for embedding facets and conversations
+  embedding_model: "all-MiniLM-L6-v2"
+
+  # Cache computed embeddings to disk to avoid recomputing on each run
+  cache_embeddings: true
+  embeddings_cache_path: "data/facets_embeddings.npy"
+
+data:
+  facets_path: "data/facets_processed.csv"
+  conversations_path: "conversations/sample_conversations.json"
+
+logging:
+  level: "INFO"           # DEBUG | INFO | WARNING | ERROR
+  log_file: "logs/scorer.log"

@@ -1,0 +1,45 @@
+version: "3.9"
+
+services:
+  # ── Ollama — open-weights LLM server ──────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: facet-ollama
+    volumes:
+      - ollama_data:/root/.ollama
+    ports:
+      - "11434:11434"
+    restart: unless-stopped
+    # Pull the model on first start
+    entrypoint: ["/bin/sh", "-c", "ollama serve & sleep 5 && ollama pull llama3:8b && wait"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  # ── Facet Scorer app + Streamlit UI ──────────────────────────────────────
+  scorer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: app
+    container_name: facet-scorer
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+      - LOG_LEVEL=INFO
+    volumes:
+      # Mount data dir so processed CSV & cached embeddings persist
+      - ./data:/app/data
+      # Mount conversations dir for output JSON files
+      - ./conversations:/app/conversations
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+
+volumes:
+  ollama_data:

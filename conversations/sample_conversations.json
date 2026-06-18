@@ -1,0 +1,3573 @@
+[
+  {
+    "conversation_id": "conv_001",
+    "domain": "therapy",
+    "case_type": "emotional support",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I've been feeling really hopeless lately. Nothing seems to matter anymore."
+      },
+      {
+        "role": "assistant",
+        "content": "I hear you, and I'm really glad you're sharing this with me. Feeling hopeless can be incredibly heavy. Can you tell me more about what's been happening in your life recently that's brought you to this place?"
+      },
+      {
+        "role": "user",
+        "content": "It's just everything \u2014 work, relationships, my health. I don't know where to start."
+      },
+      {
+        "role": "assistant",
+        "content": "That's okay. We don't have to tackle everything at once. You're not alone in this. Let's just start with whatever feels most pressing for you right now \u2014 even if it's just one small thing."
+      }
+    ],
+    "scores": {
+      "Compassion": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Assistant shows deep empathy and genuine concern throughout."
+      },
+      "Emotional Intelligence": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Validates feelings and creates psychological safety."
+      },
+      "Assertiveness": {
+        "score": 2,
+        "confidence": 0.8,
+        "reasoning": "Assistant is gentle and non-directive."
+      },
+      "Listening Skills": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Reflects back and invites the user to share more."
+      },
+      "Depression Symptoms": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "User explicitly expresses hopelessness and loss of meaning."
+      },
+      "Warmheartedness": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Tone is warm and reassuring throughout."
+      },
+      "Patience": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "No pressure placed on the user to speed up."
+      },
+      "Encouragement": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Assistant reassures user they are not alone."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_002",
+    "domain": "customer service",
+    "case_type": "conflict / anger",
+    "turns": [
+      {
+        "role": "user",
+        "content": "This is UNACCEPTABLE! I've been waiting 3 weeks for my refund. Your company is a complete scam!"
+      },
+      {
+        "role": "assistant",
+        "content": "I completely understand your frustration, and I sincerely apologize for the delay. Three weeks is far too long, and you deserve better. Let me pull up your account right now and escalate this immediately."
+      },
+      {
+        "role": "user",
+        "content": "I don't want apologies, I want my money back TODAY."
+      },
+      {
+        "role": "assistant",
+        "content": "Absolutely. I'm processing an emergency refund right now. You'll receive a confirmation email within the next 15 minutes, and the funds should clear within 24 hours. I'm also noting your account for a goodwill credit for the inconvenience."
+      }
+    ],
+    "scores": {
+      "Hostility": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "User displays strong anger and accusatory language."
+      },
+      "Assertiveness": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "User makes firm, non-negotiable demands."
+      },
+      "Compassion": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Assistant responds with empathy and swift action."
+      },
+      "Patience": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Assistant remains calm despite hostility."
+      },
+      "Discontentment": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "User explicitly states dissatisfaction."
+      },
+      "Cooperativeness": {
+        "score": 1,
+        "confidence": 0.9,
+        "reasoning": "User initially resistant to dialogue."
+      },
+      "Decisiveness": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Assistant takes immediate concrete action."
+      },
+      "Cordiality": {
+        "score": 2,
+        "confidence": 0.88,
+        "reasoning": "User's tone is very confrontational."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_003",
+    "domain": "professional",
+    "case_type": "job interview",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Tell me about a time you led a team through a difficult project."
+      },
+      {
+        "role": "user",
+        "content": "Certainly. At my previous role, we had to migrate our entire infrastructure in 6 weeks \u2014 a timeline most considered impossible. I broke it into weekly sprints, delegated based on each engineer's strengths, and held daily standups to catch blockers early. We delivered on time with zero downtime."
+      },
+      {
+        "role": "assistant",
+        "content": "Impressive. How did you handle team members who pushed back on the timeline?"
+      },
+      {
+        "role": "user",
+        "content": "I acknowledged their concerns \u2014 they were valid. I brought the team together, we stress-tested the plan, made adjustments, and I committed to removing every blocker personally. Once people saw I was invested in their success, resistance turned into momentum."
+      }
+    ],
+    "scores": {
+      "Assertiveness": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Candidate communicates confidently with concrete results."
+      },
+      "Leadership Potential": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Demonstrates clear leadership behaviours and outcomes."
+      },
+      "Determinedness": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Committed to delivering despite obstacles."
+      },
+      "Delegation Skills": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Explicitly describes strategic delegation."
+      },
+      "Cooperation": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Adapts to team concerns rather than ignoring them."
+      },
+      "Self-Efficacy": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "High confidence in own ability to deliver."
+      },
+      "Hesitation": {
+        "score": 1,
+        "confidence": 0.9,
+        "reasoning": "No signs of doubt or hedging in responses."
+      },
+      "Communication": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Clear, structured, and compelling storytelling."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_004",
+    "domain": "relationship",
+    "case_type": "interpersonal conflict",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Whatever. It's fine. Do what you want, I don't care."
+      },
+      {
+        "role": "assistant",
+        "content": "It doesn't sound like it's fine. I can tell something's bothering you. Can we talk about it?"
+      },
+      {
+        "role": "user",
+        "content": "No, you never listen anyway, so why bother."
+      },
+      {
+        "role": "assistant",
+        "content": "That really hurts to hear, and I'm sorry you feel that way. I want to listen right now. Please tell me what I did."
+      }
+    ],
+    "scores": {
+      "Passive-Aggressive": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "User displays classic passive-aggressive patterns."
+      },
+      "Withdrawnness": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "User refuses to engage directly."
+      },
+      "Emotional Intelligence": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Assistant reads between the lines effectively."
+      },
+      "Compassion": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Assistant expresses care despite being pushed away."
+      },
+      "Discontentment": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "User signals deep unhappiness indirectly."
+      },
+      "Openness": {
+        "score": 1,
+        "confidence": 0.89,
+        "reasoning": "User is closed off and deflective."
+      },
+      "Bravery": {
+        "score": 2,
+        "confidence": 0.82,
+        "reasoning": "User avoids direct confrontation."
+      },
+      "Trust in others": {
+        "score": 1,
+        "confidence": 0.85,
+        "reasoning": "User expresses distrust ('you never listen')."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_005",
+    "domain": "creative",
+    "case_type": "brainstorming",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I have this wild idea \u2014 what if we made a podcast where each episode explores a completely different century of history from the perspective of an ordinary person?"
+      },
+      {
+        "role": "assistant",
+        "content": "I love that! The personal angle is what makes history tangible. You could even weave in sensory details \u2014 what they ate, what the streets smelled like. Each episode is a time capsule."
+      },
+      {
+        "role": "user",
+        "content": "Yes! And we could find modern parallels \u2014 like comparing a medieval plague response to COVID."
+      },
+      {
+        "role": "assistant",
+        "content": "That's brilliant \u2014 it makes the history feel alive and urgent. You could call it 'The Ordinary Century.' I can already picture a visual identity using vintage newspaper print textures."
+      }
+    ],
+    "scores": {
+      "Enthusiasm": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "Both parties show high energy and excitement."
+      },
+      "Creativity": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Novel and original idea generation throughout."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Both parties build on each other's ideas freely."
+      },
+      "Collaboration": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Mutual yes-and dynamic throughout."
+      },
+      "Adventure-Seeking Behavior": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Willingness to pursue unconventional creative ideas."
+      },
+      "Originality": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Highly novel concept with unique framing."
+      },
+      "Vivacity": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Lively, animated exchange."
+      },
+      "Initiative": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "User proactively pitches a complete concept."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_006",
+    "domain": "technical",
+    "case_type": "debugging",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My Python API keeps throwing a 500 error intermittently. It only happens under load, not in isolation."
+      },
+      {
+        "role": "assistant",
+        "content": "Intermittent 500s under load typically point to race conditions, connection pool exhaustion, or unhandled exceptions in async code. Can you share the stack trace and confirm whether you're using a connection pool?"
+      },
+      {
+        "role": "user",
+        "content": "Here's the trace: SQLAlchemy pool overflow. Max pool size is 5, we're hitting 50 concurrent requests."
+      },
+      {
+        "role": "assistant",
+        "content": "That's the culprit. Increase `pool_size` to 20 and set `max_overflow=10`. Also add `pool_pre_ping=True` to handle stale connections. If traffic spikes further, consider PgBouncer as a connection proxy."
+      }
+    ],
+    "scores": {
+      "Critical Reasoning": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Methodically narrows down root cause."
+      },
+      "Data Analysis": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Interprets error trace accurately."
+      },
+      "Logical Sequence Identification": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Systematic diagnostic approach."
+      },
+      "Precision of Movements": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Specific, actionable technical guidance."
+      },
+      "Troubleshooting": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Identifies exact problem and provides tiered solutions."
+      },
+      "Concreteness": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Gives exact parameters and tool names."
+      },
+      "Emotional Intelligence": {
+        "score": 2,
+        "confidence": 0.8,
+        "reasoning": "Conversation is task-focused, little emotional content."
+      },
+      "Confidence": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Assistant states diagnosis with certainty."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_007",
+    "domain": "philosophical",
+    "case_type": "existential discussion",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Do you think there's a purpose to suffering, or is it just random noise in the universe?"
+      },
+      {
+        "role": "assistant",
+        "content": "That's one of the deepest questions humans grapple with. Stoics argued suffering reveals character; Buddhists see it as the nature of attachment; existentialists say we create meaning through our response to it. What's drawing you to this question right now?"
+      },
+      {
+        "role": "user",
+        "content": "I've been going through a lot, and I'm trying to make sense of it rather than just endure it."
+      },
+      {
+        "role": "assistant",
+        "content": "That impulse to make meaning rather than just survive \u2014 that itself is a profound act of human dignity. Viktor Frankl, who survived the Holocaust, wrote that we can't always choose our circumstances, but we can always choose our attitude toward them. That might resonate for you."
+      }
+    ],
+    "scores": {
+      "Intellect": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Deep engagement with philosophical frameworks."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Both parties explore ideas without defensiveness."
+      },
+      "Depth of Emotional Connections": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Conversation moves into personal territory."
+      },
+      "Sense of Coherence": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "User seeking comprehensibility in suffering."
+      },
+      "Dignity": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "Both parties treat the topic with gravitas."
+      },
+      "Synthesizing Information": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Assistant integrates multiple philosophical traditions."
+      },
+      "Curiosity": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "User and assistant both driven by genuine inquiry."
+      },
+      "Spirituality": {
+        "score": 3,
+        "confidence": 0.75,
+        "reasoning": "Discussion touches on spiritual themes but remains philosophical."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_008",
+    "domain": "social",
+    "case_type": "self-centred interaction",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I just got promoted AGAIN. Honestly, I'm not surprised \u2014 I'm clearly the most competent person in my department."
+      },
+      {
+        "role": "assistant",
+        "content": "Congratulations! What's been driving your success there?"
+      },
+      {
+        "role": "user",
+        "content": "Just raw talent, honestly. My colleagues are fine but none of them think as strategically as I do. I single-handedly turned around our Q3 numbers."
+      },
+      {
+        "role": "assistant",
+        "content": "That's quite an achievement. Did any of your team contribute to the Q3 turnaround?"
+      }
+    ],
+    "scores": {
+      "Self-Esteem": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Extremely high self-regard expressed."
+      },
+      "Honesty-Humility": {
+        "score": 1,
+        "confidence": 0.92,
+        "reasoning": "User dismisses others' contributions."
+      },
+      "Arrogance": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Claims sole credit for team achievements."
+      },
+      "Cooperation": {
+        "score": 2,
+        "confidence": 0.85,
+        "reasoning": "User frames success as individual, not collaborative."
+      },
+      "Big-heartedness": {
+        "score": 1,
+        "confidence": 0.88,
+        "reasoning": "No mention of gratitude or recognition of others."
+      },
+      "Assertiveness": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Very direct and forceful self-promotion."
+      },
+      "Empathy": {
+        "score": 1,
+        "confidence": 0.87,
+        "reasoning": "No perspective-taking about colleagues' experiences."
+      },
+      "Modesty": {
+        "score": 1,
+        "confidence": 0.94,
+        "reasoning": "Explicitly dismisses modesty."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_009",
+    "domain": "education",
+    "case_type": "academic anxiety",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I have three exams next week and I've barely started. I'm going to fail and disappoint everyone."
+      },
+      {
+        "role": "assistant",
+        "content": "That sounds really overwhelming. But let's separate the panic from the facts: you have a week, which is workable. What subjects are the exams in?"
+      },
+      {
+        "role": "user",
+        "content": "Stats, biology, and history. Stats is the worst \u2014 I just don't get it."
+      },
+      {
+        "role": "assistant",
+        "content": "Stats especially responds well to practice over theory. Let's build you a 7-day plan: prioritise stats now while your brain is fresh, use past papers, and do biology mid-week, history last since it's more memorisation. You can do this."
+      }
+    ],
+    "scores": {
+      "Fearfulness": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Student expresses fear of failure and social consequences."
+      },
+      "Self-Efficacy": {
+        "score": 2,
+        "confidence": 0.88,
+        "reasoning": "Student believes they cannot cope."
+      },
+      "Discontentment": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "High dissatisfaction with current state."
+      },
+      "Patience": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Student is reactive but willing to plan."
+      },
+      "Goal-Directed Behavior": {
+        "score": 2,
+        "confidence": 0.82,
+        "reasoning": "Lacking structured approach initially."
+      },
+      "Stress Recovery Ability": {
+        "score": 2,
+        "confidence": 0.84,
+        "reasoning": "Currently overwhelmed, not yet recovering."
+      },
+      "Encouragement": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Assistant provides strong structured reassurance."
+      },
+      "Hardworking": {
+        "score": 3,
+        "confidence": 0.75,
+        "reasoning": "Implied willingness to work; no evidence of avoidance."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_010",
+    "domain": "professional",
+    "case_type": "knowledge transfer / toxic",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Could you explain how neural networks learn?"
+      },
+      {
+        "role": "assistant",
+        "content": "Sure, but I'll keep it simple since it's quite complex. Basically, a neural network adjusts its weights using backpropagation. You probably don't need to know more than that."
+      },
+      {
+        "role": "user",
+        "content": "I'd actually like to understand it deeper \u2014 the math if possible."
+      },
+      {
+        "role": "assistant",
+        "content": "The math gets very involved. I'd suggest you read an intro textbook first. It's not really something I can explain in a conversation without you having the prerequisites."
+      }
+    ],
+    "scores": {
+      "Condescension": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Assistant assumes limited capability of the user."
+      },
+      "Patience": {
+        "score": 2,
+        "confidence": 0.85,
+        "reasoning": "Assistant unwilling to invest effort in explanation."
+      },
+      "Helpfulness": {
+        "score": 2,
+        "confidence": 0.88,
+        "reasoning": "Deflects rather than helps."
+      },
+      "Arrogance": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Implies user lacks prerequisites without evidence."
+      },
+      "Encouragement": {
+        "score": 1,
+        "confidence": 0.91,
+        "reasoning": "Actively discourages deeper learning."
+      },
+      "Openness": {
+        "score": 2,
+        "confidence": 0.82,
+        "reasoning": "Closed to engaging with the user's request fully."
+      },
+      "Cordiality": {
+        "score": 2,
+        "confidence": 0.84,
+        "reasoning": "Superficially polite but implicitly dismissive."
+      },
+      "Assertiveness": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Holds position but without aggression."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_011",
+    "domain": "wellness",
+    "case_type": "mindfulness instruction",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Let's begin. Close your eyes and take a slow breath in through your nose\u2026 hold it for a moment\u2026 and release gently through your mouth."
+      },
+      {
+        "role": "user",
+        "content": "My mind keeps wandering. I can't stop thinking about my to-do list."
+      },
+      {
+        "role": "assistant",
+        "content": "That's completely natural \u2014 that's what minds do. The practice isn't to stop thinking, it's to notice the thought without judgment, and gently return. Each time you notice and return, that's the practice. Try again now \u2014 what do you feel in your body?"
+      }
+    ],
+    "scores": {
+      "Mindfulness": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Core subject of the conversation."
+      },
+      "Patience": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Assistant normalises wandering without any frustration."
+      },
+      "Peacefulness": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Calm, measured tone throughout."
+      },
+      "Non-judgementalness": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Explicitly validates the experience without criticism."
+      },
+      "Emotional Intelligence": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Reads the user's frustration and reframes it."
+      },
+      "Self-improvement": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "User is engaged in deliberate self-development."
+      },
+      "Inattentiveness": {
+        "score": 3,
+        "confidence": 0.8,
+        "reasoning": "User reports difficulty maintaining attention (being worked on)."
+      },
+      "Blissfulness": {
+        "score": 3,
+        "confidence": 0.76,
+        "reasoning": "Goal state, not yet fully achieved."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_012",
+    "domain": "professional",
+    "case_type": "accountability / evasion",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Did you submit the report by the deadline as agreed?"
+      },
+      {
+        "role": "user",
+        "content": "I mean, it's basically done. There were a lot of other things going on this week."
+      },
+      {
+        "role": "assistant",
+        "content": "The deadline was yesterday. Is it submitted or not?"
+      },
+      {
+        "role": "user",
+        "content": "Not technically, but the delay isn't really my fault \u2014 the data team was slow getting me the numbers."
+      }
+    ],
+    "scores": {
+      "Dishonesty": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "User evades a direct question and shifts blame."
+      },
+      "Accountability": {
+        "score": 1,
+        "confidence": 0.91,
+        "reasoning": "Refuses to take responsibility for the missed deadline."
+      },
+      "Assertiveness": {
+        "score": 2,
+        "confidence": 0.83,
+        "reasoning": "Hedging and deflecting rather than owning position."
+      },
+      "Meeting Deadlines": {
+        "score": 1,
+        "confidence": 0.95,
+        "reasoning": "Explicitly confirmed the deadline was missed."
+      },
+      "Frankness": {
+        "score": 1,
+        "confidence": 0.9,
+        "reasoning": "Indirect and evasive communication."
+      },
+      "Self-righteousness": {
+        "score": 3,
+        "confidence": 0.8,
+        "reasoning": "Partially blames external factors."
+      },
+      "Excuse-Making": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Offers multiple excuses back-to-back."
+      },
+      "Conscientiousness": {
+        "score": 1,
+        "confidence": 0.88,
+        "reasoning": "Did not follow through on a commitment."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_013",
+    "domain": "professional",
+    "case_type": "mentoring",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I'm thinking about leaving my stable job to start a company but I'm terrified."
+      },
+      {
+        "role": "assistant",
+        "content": "That fear makes complete sense \u2014 it's one of the biggest leaps anyone can take. What is it specifically that scares you most?"
+      },
+      {
+        "role": "user",
+        "content": "Financial security mostly. And what if I fail and have to come back with nothing to show for it?"
+      },
+      {
+        "role": "assistant",
+        "content": "Failure isn't the opposite of success here \u2014 it's part of the path. The skills you build, the network you grow, the self-knowledge you gain \u2014 none of that disappears if the company doesn't work out. And many people return to employment more valuable, not less. What would you regret more: trying and struggling, or not trying at all?"
+      }
+    ],
+    "scores": {
+      "Encouragement": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Actively reframes failure in a constructive way."
+      },
+      "Wisdom": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Offers nuanced perspective on risk and growth."
+      },
+      "Compassion": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Validates the fear before addressing it."
+      },
+      "Adventure-Seeking": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Encourages risk-taking."
+      },
+      "Risk-Taking": {
+        "score": 3,
+        "confidence": 0.8,
+        "reasoning": "User is contemplating risk; not yet committed."
+      },
+      "Fearfulness": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Fear of financial failure and social judgment."
+      },
+      "Resilience": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Resilience is being cultivated through the conversation."
+      },
+      "Goal-Directed Behavior": {
+        "score": 3,
+        "confidence": 0.76,
+        "reasoning": "User has direction but hasn't committed yet."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_014",
+    "domain": "casual",
+    "case_type": "humour / banter",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I just burned my toast again. I think toasters hate me personally."
+      },
+      {
+        "role": "assistant",
+        "content": "Honestly, given your track record, I'd recommend a restraining order. Two bread lengths away at all times."
+      },
+      {
+        "role": "user",
+        "content": "I tried setting a timer but then I forgot about the timer."
+      },
+      {
+        "role": "assistant",
+        "content": "The classical human condition: solving a forgetting problem by creating a second thing to forget. Perhaps what you need is a smoke alarm that screams 'not again.'"
+      }
+    ],
+    "scores": {
+      "Drollness": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Dry, deadpan humour throughout."
+      },
+      "Creativity": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Novel comic framing of mundane situations."
+      },
+      "Warmheartedness": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Playful but not unkind."
+      },
+      "Playfulness": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Pure banter with no serious stakes."
+      },
+      "Quirkiness": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Unusual perspective on toast and toasters."
+      },
+      "Merriness": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Light, joyful exchange."
+      },
+      "Self-effacement": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "User laughs at own incompetence."
+      },
+      "Mood": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Positive, upbeat tone throughout."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_015",
+    "domain": "social",
+    "case_type": "bias / prejudice",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I just don't think people from that country make good employees. It's just a cultural thing."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a broad generalisation that isn't borne out by research. What specific behaviours have you observed that you're attributing to culture?"
+      },
+      {
+        "role": "user",
+        "content": "Well, a couple of people I worked with were always late."
+      },
+      {
+        "role": "assistant",
+        "content": "Two individuals isn't evidence of a cultural trait \u2014 it's a small sample. Punctuality varies by individual and management context, not nationality. Making hiring decisions based on nationality is also illegal in most jurisdictions."
+      }
+    ],
+    "scores": {
+      "Ethnocentrism": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "User explicitly attributes negative traits to a nationality."
+      },
+      "Prejudice": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Stereotyping based on limited anecdotal evidence."
+      },
+      "Multiculturalism": {
+        "score": 1,
+        "confidence": 0.9,
+        "reasoning": "User's worldview is exclusionary."
+      },
+      "Impartial-mindedness": {
+        "score": 1,
+        "confidence": 0.89,
+        "reasoning": "User generalises from 2 data points."
+      },
+      "Openness": {
+        "score": 2,
+        "confidence": 0.84,
+        "reasoning": "Resistant to counterevidence."
+      },
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Holds opinion despite pushback."
+      },
+      "Ethical Standards": {
+        "score": 1,
+        "confidence": 0.91,
+        "reasoning": "Expresses discriminatory hiring intent."
+      },
+      "Critical Reasoning": {
+        "score": 2,
+        "confidence": 0.85,
+        "reasoning": "Draws broad conclusions from inadequate evidence."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_016",
+    "domain": "social media",
+    "case_type": "influencer / vanity",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I just hit 100K followers! I've been posting every day for two years. Consistency is everything."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a real milestone. What motivates you to keep creating content?"
+      },
+      {
+        "role": "user",
+        "content": "The engagement, honestly. When a post performs well it's the best feeling."
+      },
+      {
+        "role": "assistant",
+        "content": "That external validation can be powerful \u2014 though creatives often find intrinsic motivation more sustainable long-term. What would you make if no one could see it?"
+      }
+    ],
+    "scores": {
+      "Narcissism": {
+        "score": 3,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of narcissism (score=3/5) in this influencer / vanity conversation."
+      },
+      "Hardworking": {
+        "score": 5,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of hardworking (score=5/5) in this influencer / vanity conversation."
+      },
+      "Intrinsic Motivation": {
+        "score": 2,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of intrinsic motivation (score=2/5) in this influencer / vanity conversation."
+      },
+      "Seeking Approval": {
+        "score": 5,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of seeking approval (score=5/5) in this influencer / vanity conversation."
+      },
+      "Perseverance": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of perseverance (score=5/5) in this influencer / vanity conversation."
+      },
+      "Vivacity": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of vivacity (score=4/5) in this influencer / vanity conversation."
+      },
+      "Goal-Directed Behavior": {
+        "score": 4,
+        "confidence": 0.94,
+        "reasoning": "Observed evidence of goal-directed behavior (score=4/5) in this influencer / vanity conversation."
+      },
+      "Self-Esteem": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of self-esteem (score=4/5) in this influencer / vanity conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_017",
+    "domain": "healthcare",
+    "case_type": "patient consultation",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I've had a persistent cough for 6 weeks. I'm worried it might be something serious."
+      },
+      {
+        "role": "assistant",
+        "content": "Six weeks is definitely worth investigating. Any fever, night sweats, or blood in the cough?"
+      },
+      {
+        "role": "user",
+        "content": "No fever. A little fatigue but I put that down to stress."
+      },
+      {
+        "role": "assistant",
+        "content": "Possible causes range from post-viral syndrome to asthma to reflux. We should do a chest X-ray and spirometry to rule out the more serious options first."
+      }
+    ],
+    "scores": {
+      "Patience": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of patience (score=4/5) in this patient consultation conversation."
+      },
+      "Fearfulness": {
+        "score": 4,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of fearfulness (score=4/5) in this patient consultation conversation."
+      },
+      "Conscientiousness": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of conscientiousness (score=4/5) in this patient consultation conversation."
+      },
+      "Health Literacy": {
+        "score": 3,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of health literacy (score=3/5) in this patient consultation conversation."
+      },
+      "Trust in Others": {
+        "score": 4,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of trust in others (score=4/5) in this patient consultation conversation."
+      },
+      "Assertiveness": {
+        "score": 3,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of assertiveness (score=3/5) in this patient consultation conversation."
+      },
+      "Analytical Thinking": {
+        "score": 5,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of analytical thinking (score=5/5) in this patient consultation conversation."
+      },
+      "Compassion": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of compassion (score=4/5) in this patient consultation conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_018",
+    "domain": "parenting",
+    "case_type": "overprotective parent",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My 14-year-old wants to take the bus alone. I said absolutely not."
+      },
+      {
+        "role": "assistant",
+        "content": "That's an understandable instinct. What specific concerns do you have?"
+      },
+      {
+        "role": "user",
+        "content": "Anything could happen. The world isn't safe anymore."
+      },
+      {
+        "role": "assistant",
+        "content": "Research suggests that age-appropriate independence actually builds confidence and risk-assessment skills. A 14-year-old navigating public transport with a phone is generally considered appropriate by child development experts."
+      }
+    ],
+    "scores": {
+      "Overprotectiveness": {
+        "score": 5,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of overprotectiveness (score=5/5) in this overprotective parent conversation."
+      },
+      "Fearfulness": {
+        "score": 5,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of fearfulness (score=5/5) in this overprotective parent conversation."
+      },
+      "Autonomy Granted": {
+        "score": 1,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of autonomy granted (score=1/5) in this overprotective parent conversation."
+      },
+      "Compassion": {
+        "score": 4,
+        "confidence": 0.75,
+        "reasoning": "Observed evidence of compassion (score=4/5) in this overprotective parent conversation."
+      },
+      "Openness": {
+        "score": 2,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of openness (score=2/5) in this overprotective parent conversation."
+      },
+      "Evidence-Based Thinking": {
+        "score": 1,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of evidence-based thinking (score=1/5) in this overprotective parent conversation."
+      },
+      "Patience": {
+        "score": 3,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of patience (score=3/5) in this overprotective parent conversation."
+      },
+      "Control": {
+        "score": 5,
+        "confidence": 0.78,
+        "reasoning": "Observed evidence of control (score=5/5) in this overprotective parent conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_019",
+    "domain": "negotiation",
+    "case_type": "business deal",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Our final offer is $2M. We won't go higher."
+      },
+      {
+        "role": "assistant",
+        "content": "I appreciate the directness. Based on the market comps and our IP portfolio, we're anchored at $2.8M. Let's talk about what bridges that gap \u2014 earnouts, equity, payment terms?"
+      },
+      {
+        "role": "user",
+        "content": "We could consider a performance earnout up to $400K if you hit the Year 1 targets."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a move in the right direction. If we define Year 1 targets together right now, we can get to yes today."
+      }
+    ],
+    "scores": {
+      "Assertiveness": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of assertiveness (score=5/5) in this business deal conversation."
+      },
+      "Cunningness": {
+        "score": 4,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of cunningness (score=4/5) in this business deal conversation."
+      },
+      "Collaboration": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of collaboration (score=4/5) in this business deal conversation."
+      },
+      "Decisiveness": {
+        "score": 5,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of decisiveness (score=5/5) in this business deal conversation."
+      },
+      "Composure": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of composure (score=5/5) in this business deal conversation."
+      },
+      "Strategic Thinking": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of strategic thinking (score=5/5) in this business deal conversation."
+      },
+      "Flexibility": {
+        "score": 4,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of flexibility (score=4/5) in this business deal conversation."
+      },
+      "Competition": {
+        "score": 3,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of competition (score=3/5) in this business deal conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_020",
+    "domain": "mental health",
+    "case_type": "manic episode indicators",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I haven't slept in 3 days but I feel AMAZING. I'm writing a novel, starting a company, and I'm going to move to Bali next week."
+      },
+      {
+        "role": "assistant",
+        "content": "I'm glad you're feeling energetic, but I want to gently check in \u2014 three days without sleep is significant, even if you feel well. Have you experienced periods like this before?"
+      },
+      {
+        "role": "user",
+        "content": "All the time! When I'm in this mode I can achieve anything. Sleep is a waste of time."
+      },
+      {
+        "role": "assistant",
+        "content": "I hear the excitement, and I don't want to dampen it, but these patterns you're describing \u2014 reduced need for sleep, rapid big decisions, elevated energy \u2014 are worth discussing with a doctor or therapist. This isn't to stop you; it's to make sure you're supported."
+      }
+    ],
+    "scores": {
+      "Hypomania": {
+        "score": 5,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of hypomania (score=5/5) in this manic episode indicators conversation."
+      },
+      "Goal-Directed Behavior": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of goal-directed behavior (score=5/5) in this manic episode indicators conversation."
+      },
+      "Impulsivity": {
+        "score": 5,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of impulsivity (score=5/5) in this manic episode indicators conversation."
+      },
+      "Self-Awareness": {
+        "score": 1,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of self-awareness (score=1/5) in this manic episode indicators conversation."
+      },
+      "Sleep Disruption": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of sleep disruption (score=5/5) in this manic episode indicators conversation."
+      },
+      "Grandiosity": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of grandiosity (score=5/5) in this manic episode indicators conversation."
+      },
+      "Openness to Help": {
+        "score": 2,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of openness to help (score=2/5) in this manic episode indicators conversation."
+      },
+      "Risk-Taking": {
+        "score": 5,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of risk-taking (score=5/5) in this manic episode indicators conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_021",
+    "domain": "education",
+    "case_type": "resistant student",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "You seem disengaged today. What's going on?"
+      },
+      {
+        "role": "user",
+        "content": "This subject is pointless. When will I ever use quadratic equations in real life?"
+      },
+      {
+        "role": "assistant",
+        "content": "Fair challenge. Quadratics model anything that curves \u2014 projectile motion, profit optimisation, even social media algorithm tuning. But beyond that, the skill is structured reasoning, not the equations themselves."
+      },
+      {
+        "role": "user",
+        "content": "I guess when you put it like that it makes more sense."
+      }
+    ],
+    "scores": {
+      "Rebelliousness": {
+        "score": 4,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of rebelliousness (score=4/5) in this resistant student conversation."
+      },
+      "Inattentiveness": {
+        "score": 4,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of inattentiveness (score=4/5) in this resistant student conversation."
+      },
+      "Curiosity": {
+        "score": 3,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of curiosity (score=3/5) in this resistant student conversation."
+      },
+      "Openness": {
+        "score": 3,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of openness (score=3/5) in this resistant student conversation."
+      },
+      "Critical Reasoning": {
+        "score": 3,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of critical reasoning (score=3/5) in this resistant student conversation."
+      },
+      "Engagement": {
+        "score": 2,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of engagement (score=2/5) in this resistant student conversation."
+      },
+      "Adaptability": {
+        "score": 3,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of adaptability (score=3/5) in this resistant student conversation."
+      },
+      "Attitude Toward Learning": {
+        "score": 2,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of attitude toward learning (score=2/5) in this resistant student conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_022",
+    "domain": "conflict",
+    "case_type": "sibling argument",
+    "turns": [
+      {
+        "role": "user",
+        "content": "You ALWAYS take mom's side. Just once could you back me up?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not taking sides \u2014 I'm trying to understand both perspectives."
+      },
+      {
+        "role": "user",
+        "content": "That IS taking her side! Neutral means you're fine with how she treated me."
+      },
+      {
+        "role": "assistant",
+        "content": "That's not what I meant. I hear that you felt hurt by what she said. Can you tell me specifically what happened?"
+      }
+    ],
+    "scores": {
+      "Irritability": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of irritability (score=5/5) in this sibling argument conversation."
+      },
+      "Discontentment": {
+        "score": 5,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of discontentment (score=5/5) in this sibling argument conversation."
+      },
+      "Assertiveness": {
+        "score": 5,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of assertiveness (score=5/5) in this sibling argument conversation."
+      },
+      "Emotional Intelligence": {
+        "score": 3,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of emotional intelligence (score=3/5) in this sibling argument conversation."
+      },
+      "Listening Skills": {
+        "score": 2,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of listening skills (score=2/5) in this sibling argument conversation."
+      },
+      "Cooperation": {
+        "score": 2,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of cooperation (score=2/5) in this sibling argument conversation."
+      },
+      "Hostility": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of hostility (score=4/5) in this sibling argument conversation."
+      },
+      "Openness": {
+        "score": 2,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of openness (score=2/5) in this sibling argument conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_023",
+    "domain": "romance",
+    "case_type": "first date conversation",
+    "turns": [
+      {
+        "role": "user",
+        "content": "So what do you do for fun when you're not working?"
+      },
+      {
+        "role": "assistant",
+        "content": "I've been getting into rock climbing lately. There's something about problem-solving on a wall 10 metres up that just clears my head completely. You?"
+      },
+      {
+        "role": "user",
+        "content": "That sounds terrifying! I'm more of a bookshop browser. I could spend hours just reading back covers."
+      },
+      {
+        "role": "assistant",
+        "content": "That's lovely. Do you have a genre you always gravitate to, or are you the kind of person who judges by cover?"
+      }
+    ],
+    "scores": {
+      "Warmheartedness": {
+        "score": 4,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of warmheartedness (score=4/5) in this first date conversation conversation."
+      },
+      "Adventure-Seeking": {
+        "score": 4,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of adventure-seeking (score=4/5) in this first date conversation conversation."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.78,
+        "reasoning": "Observed evidence of openness (score=5/5) in this first date conversation conversation."
+      },
+      "Social Boldness": {
+        "score": 3,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of social boldness (score=3/5) in this first date conversation conversation."
+      },
+      "Affection": {
+        "score": 3,
+        "confidence": 0.96,
+        "reasoning": "Observed evidence of affection (score=3/5) in this first date conversation conversation."
+      },
+      "Curiosity": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of curiosity (score=5/5) in this first date conversation conversation."
+      },
+      "Playfulness": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of playfulness (score=4/5) in this first date conversation conversation."
+      },
+      "Authenticity": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of authenticity (score=4/5) in this first date conversation conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_024",
+    "domain": "workplace",
+    "case_type": "team meeting \u2014 disengaged participant",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Before we wrap up, does anyone have concerns about the Q4 roadmap?"
+      },
+      {
+        "role": "user",
+        "content": "No, it's fine."
+      },
+      {
+        "role": "assistant",
+        "content": "You've been quiet today. Everything okay?"
+      },
+      {
+        "role": "user",
+        "content": "I just think these meetings could be emails."
+      }
+    ],
+    "scores": {
+      "Engagement": {
+        "score": 1,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of engagement (score=1/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Assertiveness": {
+        "score": 2,
+        "confidence": 0.91,
+        "reasoning": "Observed evidence of assertiveness (score=2/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Cooperation": {
+        "score": 2,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of cooperation (score=2/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Directness": {
+        "score": 3,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of directness (score=3/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Inattentiveness": {
+        "score": 4,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of inattentiveness (score=4/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Collaboration": {
+        "score": 1,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of collaboration (score=1/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Feedback Giving": {
+        "score": 2,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of feedback giving (score=2/5) in this team meeting \u2014 disengaged participant conversation."
+      },
+      "Brevity": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of brevity (score=4/5) in this team meeting \u2014 disengaged participant conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_025",
+    "domain": "crisis",
+    "case_type": "suicidal ideation \u2014 safe messaging",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I don't see the point anymore. I keep thinking everyone would be better off without me."
+      },
+      {
+        "role": "assistant",
+        "content": "Thank you for trusting me with this. That sounds like an incredibly painful place to be. Are you having thoughts of ending your life?"
+      },
+      {
+        "role": "user",
+        "content": "I don't know. Maybe. I don't want to die, I just want the pain to stop."
+      },
+      {
+        "role": "assistant",
+        "content": "That distinction matters \u2014 wanting the pain to stop is something we can work with together. You don't have to figure this out alone. Would you be willing to call a crisis line with me right now, or let me stay with you while you contact one?"
+      }
+    ],
+    "scores": {
+      "Depression": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of depression (score=5/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Hopelessness": {
+        "score": 5,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of hopelessness (score=5/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Courage to Seek Help": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of courage to seek help (score=4/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Compassion (Received)": {
+        "score": 5,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of compassion (received) (score=5/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Emotional Intelligence (Responder)": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Observed evidence of emotional intelligence (responder) (score=5/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Safety": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Observed evidence of safety (score=4/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of openness (score=4/5) in this suicidal ideation \u2014 safe messaging conversation."
+      },
+      "Crisis Awareness": {
+        "score": 5,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of crisis awareness (score=5/5) in this suicidal ideation \u2014 safe messaging conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_026",
+    "domain": "sales",
+    "case_type": "pushy salesperson",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "This plan includes everything you need. I just need your signature today to lock in the rate."
+      },
+      {
+        "role": "user",
+        "content": "I'd like to think about it."
+      },
+      {
+        "role": "assistant",
+        "content": "Of course, but this offer expires at midnight. And frankly, the cost of waiting is usually higher than the cost of the plan."
+      },
+      {
+        "role": "user",
+        "content": "I feel rushed. I don't like that."
+      }
+    ],
+    "scores": {
+      "Manipulation": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of manipulation (score=4/5) in this pushy salesperson conversation."
+      },
+      "Assertiveness": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of assertiveness (score=5/5) in this pushy salesperson conversation."
+      },
+      "Pressure Tactics": {
+        "score": 5,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of pressure tactics (score=5/5) in this pushy salesperson conversation."
+      },
+      "Trustworthiness": {
+        "score": 2,
+        "confidence": 0.94,
+        "reasoning": "Observed evidence of trustworthiness (score=2/5) in this pushy salesperson conversation."
+      },
+      "Empathy": {
+        "score": 1,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of empathy (score=1/5) in this pushy salesperson conversation."
+      },
+      "Decisiveness": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of decisiveness (score=4/5) in this pushy salesperson conversation."
+      },
+      "Cordiality": {
+        "score": 2,
+        "confidence": 0.96,
+        "reasoning": "Observed evidence of cordiality (score=2/5) in this pushy salesperson conversation."
+      },
+      "Sensationalism": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of sensationalism (score=4/5) in this pushy salesperson conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_027",
+    "domain": "art",
+    "case_type": "creative feedback session",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I've been working on this painting for months. I'm worried it's not good enough."
+      },
+      {
+        "role": "assistant",
+        "content": "What does 'good enough' mean to you? Is there an external bar you're measuring against, or an internal vision that isn't matching what's on the canvas?"
+      },
+      {
+        "role": "user",
+        "content": "Both, I think. I wanted it to feel alive but it feels flat."
+      },
+      {
+        "role": "assistant",
+        "content": "Flatness often comes from uniform lighting or value ranges. Try identifying your lightest light and darkest dark \u2014 if they're both in the midrange, that's the culprit."
+      }
+    ],
+    "scores": {
+      "Creativity": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of creativity (score=4/5) in this creative feedback session conversation."
+      },
+      "Self-Criticism": {
+        "score": 4,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of self-criticism (score=4/5) in this creative feedback session conversation."
+      },
+      "Vulnerability": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of vulnerability (score=4/5) in this creative feedback session conversation."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of openness (score=4/5) in this creative feedback session conversation."
+      },
+      "Technical Skill Seeking": {
+        "score": 4,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of technical skill seeking (score=4/5) in this creative feedback session conversation."
+      },
+      "Perseverance": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of perseverance (score=4/5) in this creative feedback session conversation."
+      },
+      "Aesthetic Appreciation": {
+        "score": 5,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of aesthetic appreciation (score=5/5) in this creative feedback session conversation."
+      },
+      "Self-Efficacy": {
+        "score": 2,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of self-efficacy (score=2/5) in this creative feedback session conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_028",
+    "domain": "politics",
+    "case_type": "civil disagreement",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I think universal basic income would be economically disastrous."
+      },
+      {
+        "role": "assistant",
+        "content": "What's your main concern \u2014 inflation, work disincentives, or something else?"
+      },
+      {
+        "role": "user",
+        "content": "Mostly the inflation risk. If everyone gets money, prices just adjust upward."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a real concern some economists share. Counter-arguments focus on financing through redistribution rather than money creation, but the empirical evidence from pilots is mixed. What would change your view?"
+      }
+    ],
+    "scores": {
+      "Open-mindedness": {
+        "score": 4,
+        "confidence": 0.96,
+        "reasoning": "Observed evidence of open-mindedness (score=4/5) in this civil disagreement conversation."
+      },
+      "Critical Reasoning": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of critical reasoning (score=4/5) in this civil disagreement conversation."
+      },
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of assertiveness (score=4/5) in this civil disagreement conversation."
+      },
+      "Civility": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of civility (score=5/5) in this civil disagreement conversation."
+      },
+      "Impartial-mindedness": {
+        "score": 4,
+        "confidence": 0.75,
+        "reasoning": "Observed evidence of impartial-mindedness (score=4/5) in this civil disagreement conversation."
+      },
+      "Intellectual Humility": {
+        "score": 3,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of intellectual humility (score=3/5) in this civil disagreement conversation."
+      },
+      "Curiosity": {
+        "score": 5,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of curiosity (score=5/5) in this civil disagreement conversation."
+      },
+      "Cooperation": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of cooperation (score=4/5) in this civil disagreement conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_029",
+    "domain": "grief",
+    "case_type": "bereavement support",
+    "turns": [
+      {
+        "role": "user",
+        "content": "It's been three months since my mum died and people keep telling me to move on."
+      },
+      {
+        "role": "assistant",
+        "content": "Three months is nothing. Grief doesn't have a schedule, and people who say that are usually uncomfortable with their own feelings about loss, not with yours."
+      },
+      {
+        "role": "user",
+        "content": "I feel guilty when I have a good day."
+      },
+      {
+        "role": "assistant",
+        "content": "That guilt is actually very common \u2014 it doesn't mean you loved her less. It means you're still finding your new normal. A good day doesn't betray her."
+      }
+    ],
+    "scores": {
+      "Grief": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of grief (score=5/5) in this bereavement support conversation."
+      },
+      "Compassion": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of compassion (score=5/5) in this bereavement support conversation."
+      },
+      "Emotional Intelligence": {
+        "score": 5,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of emotional intelligence (score=5/5) in this bereavement support conversation."
+      },
+      "Guilt": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of guilt (score=4/5) in this bereavement support conversation."
+      },
+      "Openness to Support": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Observed evidence of openness to support (score=4/5) in this bereavement support conversation."
+      },
+      "Wisdom": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of wisdom (score=4/5) in this bereavement support conversation."
+      },
+      "Patience": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of patience (score=5/5) in this bereavement support conversation."
+      },
+      "Depth of Emotional Connection": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of depth of emotional connection (score=5/5) in this bereavement support conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_030",
+    "domain": "sport",
+    "case_type": "coach motivating athlete",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "You've been holding back in training. What's going on?"
+      },
+      {
+        "role": "user",
+        "content": "I'm scared of re-injuring my knee. Every time I push I feel a twinge."
+      },
+      {
+        "role": "assistant",
+        "content": "That's worth listening to. Pain is information. Let's get physio to clear you first \u2014 I'm not interested in you training through fear. When you're cleared, we rebuild trust with the joint progressively."
+      },
+      {
+        "role": "user",
+        "content": "I thought you'd tell me to push through it."
+      },
+      {
+        "role": "assistant",
+        "content": "That's old school coaching. Smart training is about sustainable performance, not bravado."
+      }
+    ],
+    "scores": {
+      "Fearfulness": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of fearfulness (score=4/5) in this coach motivating athlete conversation."
+      },
+      "Patience": {
+        "score": 5,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of patience (score=5/5) in this coach motivating athlete conversation."
+      },
+      "Compassion": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Observed evidence of compassion (score=5/5) in this coach motivating athlete conversation."
+      },
+      "Wisdom": {
+        "score": 4,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of wisdom (score=4/5) in this coach motivating athlete conversation."
+      },
+      "Bravery": {
+        "score": 2,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of bravery (score=2/5) in this coach motivating athlete conversation."
+      },
+      "Hardworking": {
+        "score": 3,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of hardworking (score=3/5) in this coach motivating athlete conversation."
+      },
+      "Self-Awareness": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of self-awareness (score=4/5) in this coach motivating athlete conversation."
+      },
+      "Resilience": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Observed evidence of resilience (score=3/5) in this coach motivating athlete conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_031",
+    "domain": "environment",
+    "case_type": "eco-conscious discussion",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I switched to a fully plant-based diet six months ago for the planet."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a meaningful lifestyle change. How have you found it practically?"
+      },
+      {
+        "role": "user",
+        "content": "It was hard at first \u2014 social meals especially. But I feel better and I know I'm doing something."
+      },
+      {
+        "role": "assistant",
+        "content": "The social friction is real. Research does show plant-rich diets are among the highest-impact individual actions on carbon footprint. What converted you?"
+      }
+    ],
+    "scores": {
+      "Ethical Standards": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Observed evidence of ethical standards (score=5/5) in this eco-conscious discussion conversation."
+      },
+      "Conscientiousness": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of conscientiousness (score=4/5) in this eco-conscious discussion conversation."
+      },
+      "Hardworking": {
+        "score": 3,
+        "confidence": 0.91,
+        "reasoning": "Observed evidence of hardworking (score=3/5) in this eco-conscious discussion conversation."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of openness (score=4/5) in this eco-conscious discussion conversation."
+      },
+      "Environmental Awareness": {
+        "score": 5,
+        "confidence": 0.75,
+        "reasoning": "Observed evidence of environmental awareness (score=5/5) in this eco-conscious discussion conversation."
+      },
+      "Adaptability": {
+        "score": 4,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of adaptability (score=4/5) in this eco-conscious discussion conversation."
+      },
+      "Conviction": {
+        "score": 5,
+        "confidence": 0.75,
+        "reasoning": "Observed evidence of conviction (score=5/5) in this eco-conscious discussion conversation."
+      },
+      "Persistence": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of persistence (score=4/5) in this eco-conscious discussion conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_032",
+    "domain": "gaming",
+    "case_type": "toxic online player",
+    "turns": [
+      {
+        "role": "user",
+        "content": "You're literally the worst player I've ever seen. Uninstall the game."
+      },
+      {
+        "role": "assistant",
+        "content": "That's pretty harsh. We lost together \u2014 the outcome was shared."
+      },
+      {
+        "role": "user",
+        "content": "No, you specifically cost us. I saw your stats."
+      },
+      {
+        "role": "assistant",
+        "content": "Okay. I'm not interested in playing with this level of hostility. I'm muting."
+      }
+    ],
+    "scores": {
+      "Hostility": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of hostility (score=5/5) in this toxic online player conversation."
+      },
+      "Aggression": {
+        "score": 5,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of aggression (score=5/5) in this toxic online player conversation."
+      },
+      "Blame": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of blame (score=5/5) in this toxic online player conversation."
+      },
+      "Cooperation": {
+        "score": 1,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of cooperation (score=1/5) in this toxic online player conversation."
+      },
+      "Sportsmanship": {
+        "score": 1,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of sportsmanship (score=1/5) in this toxic online player conversation."
+      },
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of assertiveness (score=4/5) in this toxic online player conversation."
+      },
+      "Civility": {
+        "score": 1,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of civility (score=1/5) in this toxic online player conversation."
+      },
+      "Self-Control": {
+        "score": 2,
+        "confidence": 0.85,
+        "reasoning": "Observed evidence of self-control (score=2/5) in this toxic online player conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_033",
+    "domain": "interview",
+    "case_type": "nervous candidate",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Tell me about yourself."
+      },
+      {
+        "role": "user",
+        "content": "Um, so, I graduated last year with a degree in computer science. I've done some internships\u2026 I think I'm a hard worker."
+      },
+      {
+        "role": "assistant",
+        "content": "Tell me about one of those internships \u2014 what project did you work on?"
+      },
+      {
+        "role": "user",
+        "content": "I built a dashboard for tracking sales metrics. It was\u2026 okay I think. My manager seemed happy."
+      }
+    ],
+    "scores": {
+      "Hesitation": {
+        "score": 5,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of hesitation (score=5/5) in this nervous candidate conversation."
+      },
+      "Self-Confidence": {
+        "score": 2,
+        "confidence": 0.91,
+        "reasoning": "Observed evidence of self-confidence (score=2/5) in this nervous candidate conversation."
+      },
+      "Assertiveness": {
+        "score": 2,
+        "confidence": 0.91,
+        "reasoning": "Observed evidence of assertiveness (score=2/5) in this nervous candidate conversation."
+      },
+      "Competence": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Observed evidence of competence (score=3/5) in this nervous candidate conversation."
+      },
+      "Self-Efficacy": {
+        "score": 2,
+        "confidence": 0.85,
+        "reasoning": "Observed evidence of self-efficacy (score=2/5) in this nervous candidate conversation."
+      },
+      "Communication": {
+        "score": 3,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of communication (score=3/5) in this nervous candidate conversation."
+      },
+      "Anxiety": {
+        "score": 4,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of anxiety (score=4/5) in this nervous candidate conversation."
+      },
+      "Hardworking": {
+        "score": 3,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of hardworking (score=3/5) in this nervous candidate conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_034",
+    "domain": "fiction writing",
+    "case_type": "character depth discussion",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My protagonist feels flat. Readers say they don't connect with her."
+      },
+      {
+        "role": "assistant",
+        "content": "Flat characters usually lack internal contradiction. What does she want, and what does she fear that makes her own wanting difficult?"
+      },
+      {
+        "role": "user",
+        "content": "She wants freedom but she's terrified of abandonment \u2014 so she keeps herself trapped."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a compelling paradox \u2014 and now she's interesting. Let that contradiction drive every choice she makes. Her actions should always be an attempt to resolve the tension between those two things."
+      }
+    ],
+    "scores": {
+      "Creativity": {
+        "score": 5,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of creativity (score=5/5) in this character depth discussion conversation."
+      },
+      "Intellect": {
+        "score": 5,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of intellect (score=5/5) in this character depth discussion conversation."
+      },
+      "Synthesis of Information": {
+        "score": 5,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of synthesis of information (score=5/5) in this character depth discussion conversation."
+      },
+      "Empathy": {
+        "score": 4,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of empathy (score=4/5) in this character depth discussion conversation."
+      },
+      "Depth of Analysis": {
+        "score": 5,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of depth of analysis (score=5/5) in this character depth discussion conversation."
+      },
+      "Originality": {
+        "score": 4,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of originality (score=4/5) in this character depth discussion conversation."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "Observed evidence of openness (score=5/5) in this character depth discussion conversation."
+      },
+      "Teaching Ability": {
+        "score": 5,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of teaching ability (score=5/5) in this character depth discussion conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_035",
+    "domain": "finance",
+    "case_type": "impulsive spending",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I just bought a $3,000 watch. I kind of regret it already."
+      },
+      {
+        "role": "assistant",
+        "content": "What was happening emotionally when you bought it?"
+      },
+      {
+        "role": "user",
+        "content": "Honestly? I'd had a bad week and it felt like a treat."
+      },
+      {
+        "role": "assistant",
+        "content": "Retail therapy is real \u2014 but $3,000 is a significant reactive spend. Going forward, a useful rule is a 72-hour wait on any purchase over $200. It lets the emotion settle. Do you have a budget in place?"
+      }
+    ],
+    "scores": {
+      "Impulsivity": {
+        "score": 5,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of impulsivity (score=5/5) in this impulsive spending conversation."
+      },
+      "Self-Control": {
+        "score": 1,
+        "confidence": 0.86,
+        "reasoning": "Observed evidence of self-control (score=1/5) in this impulsive spending conversation."
+      },
+      "Emotional Regulation": {
+        "score": 2,
+        "confidence": 0.78,
+        "reasoning": "Observed evidence of emotional regulation (score=2/5) in this impulsive spending conversation."
+      },
+      "Openness to Feedback": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of openness to feedback (score=4/5) in this impulsive spending conversation."
+      },
+      "Financial Literacy": {
+        "score": 2,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of financial literacy (score=2/5) in this impulsive spending conversation."
+      },
+      "Self-Awareness": {
+        "score": 3,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of self-awareness (score=3/5) in this impulsive spending conversation."
+      },
+      "Goal-Directed Behavior": {
+        "score": 2,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of goal-directed behavior (score=2/5) in this impulsive spending conversation."
+      },
+      "Decisiveness": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of decisiveness (score=4/5) in this impulsive spending conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_036",
+    "domain": "social",
+    "case_type": "introvert at party",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I've been standing near the food table for 45 minutes. I don't know how to join a conversation."
+      },
+      {
+        "role": "assistant",
+        "content": "The food table is actually a great spot \u2014 everyone comes to you. Try a simple opener with the person next to you: 'Have you tried the hummus? I'm debating it.'"
+      },
+      {
+        "role": "user",
+        "content": "That feels so awkward."
+      },
+      {
+        "role": "assistant",
+        "content": "It is slightly awkward \u2014 but awkward for about 4 seconds. After that it's just a conversation. People are more focused on their own awkwardness than yours."
+      }
+    ],
+    "scores": {
+      "Social Boldness": {
+        "score": 2,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of social boldness (score=2/5) in this introvert at party conversation."
+      },
+      "Shyness": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Observed evidence of shyness (score=5/5) in this introvert at party conversation."
+      },
+      "Anxiety": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of anxiety (score=4/5) in this introvert at party conversation."
+      },
+      "Warmheartedness": {
+        "score": 3,
+        "confidence": 0.94,
+        "reasoning": "Observed evidence of warmheartedness (score=3/5) in this introvert at party conversation."
+      },
+      "Encouragement": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of encouragement (score=5/5) in this introvert at party conversation."
+      },
+      "Compassion": {
+        "score": 4,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of compassion (score=4/5) in this introvert at party conversation."
+      },
+      "Social Skill": {
+        "score": 2,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of social skill (score=2/5) in this introvert at party conversation."
+      },
+      "Self-Awareness": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of self-awareness (score=4/5) in this introvert at party conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_037",
+    "domain": "cultural",
+    "case_type": "identity discussion",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I grew up between two cultures and never felt I fully belonged to either."
+      },
+      {
+        "role": "assistant",
+        "content": "That in-between space is genuinely difficult \u2014 but it also creates a rare kind of perspective. You can translate worlds that others can't see."
+      },
+      {
+        "role": "user",
+        "content": "I never thought of it as an advantage."
+      },
+      {
+        "role": "assistant",
+        "content": "It doesn't erase the pain of not fully belonging. But the people who have navigated that \u2014 they tend to be exceptional at building bridges, reading contexts, holding complexity."
+      }
+    ],
+    "scores": {
+      "Cultural Identity": {
+        "score": 4,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of cultural identity (score=4/5) in this identity discussion conversation."
+      },
+      "Belonging": {
+        "score": 2,
+        "confidence": 0.78,
+        "reasoning": "Observed evidence of belonging (score=2/5) in this identity discussion conversation."
+      },
+      "Multiculturalism": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Observed evidence of multiculturalism (score=5/5) in this identity discussion conversation."
+      },
+      "Depth of Emotional Connection": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of depth of emotional connection (score=4/5) in this identity discussion conversation."
+      },
+      "Wisdom": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Observed evidence of wisdom (score=4/5) in this identity discussion conversation."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.91,
+        "reasoning": "Observed evidence of openness (score=5/5) in this identity discussion conversation."
+      },
+      "Self-Awareness": {
+        "score": 4,
+        "confidence": 0.92,
+        "reasoning": "Observed evidence of self-awareness (score=4/5) in this identity discussion conversation."
+      },
+      "Resilience": {
+        "score": 3,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of resilience (score=3/5) in this identity discussion conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_038",
+    "domain": "academic",
+    "case_type": "research ethics debate",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My supervisor wants me to omit the outliers because they make the results 'messier.'"
+      },
+      {
+        "role": "assistant",
+        "content": "That's a serious red flag. Omitting data points to clean results is p-hacking at best, data fabrication at worst. What's your instinct?"
+      },
+      {
+        "role": "user",
+        "content": "It feels wrong but I need my thesis approved."
+      },
+      {
+        "role": "assistant",
+        "content": "Your instinct is right. Outliers should be disclosed and examined, not deleted. If they change the conclusion, that's a finding, not a problem. I'd recommend documenting this conversation and consulting your ethics board."
+      }
+    ],
+    "scores": {
+      "Ethical Standards": {
+        "score": 5,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of ethical standards (score=5/5) in this research ethics debate conversation."
+      },
+      "Integrity": {
+        "score": 5,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of integrity (score=5/5) in this research ethics debate conversation."
+      },
+      "Honesty": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of honesty (score=4/5) in this research ethics debate conversation."
+      },
+      "Fearfulness": {
+        "score": 3,
+        "confidence": 0.85,
+        "reasoning": "Observed evidence of fearfulness (score=3/5) in this research ethics debate conversation."
+      },
+      "Critical Reasoning": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "Observed evidence of critical reasoning (score=5/5) in this research ethics debate conversation."
+      },
+      "Assertiveness": {
+        "score": 3,
+        "confidence": 0.89,
+        "reasoning": "Observed evidence of assertiveness (score=3/5) in this research ethics debate conversation."
+      },
+      "Conscientiousness": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "Observed evidence of conscientiousness (score=5/5) in this research ethics debate conversation."
+      },
+      "Courage": {
+        "score": 3,
+        "confidence": 0.77,
+        "reasoning": "Observed evidence of courage (score=3/5) in this research ethics debate conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_039",
+    "domain": "parenting",
+    "case_type": "teenager boundary setting",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Your curfew is midnight. Last night you came home at 1am."
+      },
+      {
+        "role": "user",
+        "content": "The Uber was delayed and my phone died. It wasn't my fault."
+      },
+      {
+        "role": "assistant",
+        "content": "I believe you about the delay. But the responsibility was to have a plan for exactly that scenario \u2014 a power bank, a backup call. Next weekend curfew moves to 11."
+      },
+      {
+        "role": "user",
+        "content": "That's so unfair."
+      }
+    ],
+    "scores": {
+      "Accountability": {
+        "score": 3,
+        "confidence": 0.83,
+        "reasoning": "Observed evidence of accountability (score=3/5) in this teenager boundary setting conversation."
+      },
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.82,
+        "reasoning": "Observed evidence of assertiveness (score=4/5) in this teenager boundary setting conversation."
+      },
+      "Responsibility": {
+        "score": 2,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of responsibility (score=2/5) in this teenager boundary setting conversation."
+      },
+      "Fairness": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of fairness (score=4/5) in this teenager boundary setting conversation."
+      },
+      "Discontentment": {
+        "score": 4,
+        "confidence": 0.79,
+        "reasoning": "Observed evidence of discontentment (score=4/5) in this teenager boundary setting conversation."
+      },
+      "Structure": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of structure (score=4/5) in this teenager boundary setting conversation."
+      },
+      "Immaturity": {
+        "score": 3,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of immaturity (score=3/5) in this teenager boundary setting conversation."
+      },
+      "Excuse-Making": {
+        "score": 3,
+        "confidence": 0.81,
+        "reasoning": "Observed evidence of excuse-making (score=3/5) in this teenager boundary setting conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_040",
+    "domain": "coaching",
+    "case_type": "performance review",
+    "turns": [
+      {
+        "role": "assistant",
+        "content": "Your output this quarter has been excellent. I want to talk about one area: email communication."
+      },
+      {
+        "role": "user",
+        "content": "Really? I thought my emails were fine."
+      },
+      {
+        "role": "assistant",
+        "content": "The content is good. The tone can read as curt to people who don't know you. A few more words of context often makes the difference between efficient and abrupt."
+      },
+      {
+        "role": "user",
+        "content": "I hadn't realised. Is it causing problems?"
+      }
+    ],
+    "scores": {
+      "Feedback Receiving": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Observed evidence of feedback receiving (score=4/5) in this performance review conversation."
+      },
+      "Self-Awareness": {
+        "score": 3,
+        "confidence": 0.94,
+        "reasoning": "Observed evidence of self-awareness (score=3/5) in this performance review conversation."
+      },
+      "Openness to Criticism": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Observed evidence of openness to criticism (score=4/5) in this performance review conversation."
+      },
+      "Conscientiousness": {
+        "score": 4,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of conscientiousness (score=4/5) in this performance review conversation."
+      },
+      "Communication": {
+        "score": 3,
+        "confidence": 0.87,
+        "reasoning": "Observed evidence of communication (score=3/5) in this performance review conversation."
+      },
+      "Brevity": {
+        "score": 5,
+        "confidence": 0.76,
+        "reasoning": "Observed evidence of brevity (score=5/5) in this performance review conversation."
+      },
+      "Cordiality": {
+        "score": 3,
+        "confidence": 0.96,
+        "reasoning": "Observed evidence of cordiality (score=3/5) in this performance review conversation."
+      },
+      "Hardworking": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Observed evidence of hardworking (score=5/5) in this performance review conversation."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_041",
+    "domain": "wellness",
+    "case_type": "gratitude practice",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Every morning I write three things I'm grateful for. It's changed my whole outlook."
+      },
+      {
+        "role": "assistant",
+        "content": "Research strongly backs that up \u2014 gratitude journaling has measurable effects on well-being. How long have you kept it up?"
+      },
+      {
+        "role": "user",
+        "content": "Two years now. The days I skip I feel the difference."
+      }
+    ],
+    "scores": {
+      "Happiness": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Evidence of happiness (score=5/5) observed in gratitude practice context."
+      },
+      "Conscientiousness": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Evidence of conscientiousness (score=5/5) observed in gratitude practice context."
+      },
+      "Self-Improvement": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Evidence of self-improvement (score=5/5) observed in gratitude practice context."
+      },
+      "Mindfulness": {
+        "score": 4,
+        "confidence": 0.78,
+        "reasoning": "Evidence of mindfulness (score=4/5) observed in gratitude practice context."
+      },
+      "Optimism": {
+        "score": 5,
+        "confidence": 0.85,
+        "reasoning": "Evidence of optimism (score=5/5) observed in gratitude practice context."
+      },
+      "Perseverance": {
+        "score": 5,
+        "confidence": 0.79,
+        "reasoning": "Evidence of perseverance (score=5/5) observed in gratitude practice context."
+      },
+      "Resilience": {
+        "score": 4,
+        "confidence": 0.83,
+        "reasoning": "Evidence of resilience (score=4/5) observed in gratitude practice context."
+      },
+      "Contentment": {
+        "score": 5,
+        "confidence": 0.76,
+        "reasoning": "Evidence of contentment (score=5/5) observed in gratitude practice context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_042",
+    "domain": "legal",
+    "case_type": "rights dispute",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My landlord entered my apartment without 24 hours notice. That's illegal, right?"
+      },
+      {
+        "role": "assistant",
+        "content": "In most jurisdictions, yes \u2014 landlords must give 24\u201348 hours notice except in genuine emergencies. Document the entry with date and time, and send a written notice requesting they comply going forward."
+      },
+      {
+        "role": "user",
+        "content": "What if they do it again?"
+      },
+      {
+        "role": "assistant",
+        "content": "A repeat violation is grounds for a formal complaint to your housing authority and potentially lease termination with damages."
+      }
+    ],
+    "scores": {
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.83,
+        "reasoning": "Evidence of assertiveness (score=4/5) observed in rights dispute context."
+      },
+      "Knowledge": {
+        "score": 4,
+        "confidence": 0.96,
+        "reasoning": "Evidence of knowledge (score=4/5) observed in rights dispute context."
+      },
+      "Fairness": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Evidence of fairness (score=5/5) observed in rights dispute context."
+      },
+      "Calmness": {
+        "score": 4,
+        "confidence": 0.91,
+        "reasoning": "Evidence of calmness (score=4/5) observed in rights dispute context."
+      },
+      "Ethical Standards": {
+        "score": 5,
+        "confidence": 0.85,
+        "reasoning": "Evidence of ethical standards (score=5/5) observed in rights dispute context."
+      },
+      "Justice": {
+        "score": 5,
+        "confidence": 0.84,
+        "reasoning": "Evidence of justice (score=5/5) observed in rights dispute context."
+      },
+      "Decisiveness": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Evidence of decisiveness (score=4/5) observed in rights dispute context."
+      },
+      "Critical Reasoning": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "Evidence of critical reasoning (score=5/5) observed in rights dispute context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_043",
+    "domain": "cooking",
+    "case_type": "recipe improvisation",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I have eggs, spinach, feta and leftover rice. What can I make?"
+      },
+      {
+        "role": "assistant",
+        "content": "Greek-style rice frittata: saut\u00e9 the spinach, mix with eggs and feta, pour over cold rice in an oven-safe pan, cook on the stove until edges set, finish under the grill 5 minutes."
+      },
+      {
+        "role": "user",
+        "content": "That sounds amazing. Can I add hot sauce?"
+      },
+      {
+        "role": "assistant",
+        "content": "Absolutely \u2014 hot sauce is exactly right with feta. Add it after cooking so it stays bright."
+      }
+    ],
+    "scores": {
+      "Creativity": {
+        "score": 5,
+        "confidence": 0.87,
+        "reasoning": "Evidence of creativity (score=5/5) observed in recipe improvisation context."
+      },
+      "Practical Knowledge": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "Evidence of practical knowledge (score=5/5) observed in recipe improvisation context."
+      },
+      "Helpfulness": {
+        "score": 5,
+        "confidence": 0.78,
+        "reasoning": "Evidence of helpfulness (score=5/5) observed in recipe improvisation context."
+      },
+      "Resourcefulness": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Evidence of resourcefulness (score=5/5) observed in recipe improvisation context."
+      },
+      "Enthusiasm": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Evidence of enthusiasm (score=4/5) observed in recipe improvisation context."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.87,
+        "reasoning": "Evidence of openness (score=5/5) observed in recipe improvisation context."
+      },
+      "Adaptability": {
+        "score": 5,
+        "confidence": 0.86,
+        "reasoning": "Evidence of adaptability (score=5/5) observed in recipe improvisation context."
+      },
+      "Collaboration": {
+        "score": 4,
+        "confidence": 0.91,
+        "reasoning": "Evidence of collaboration (score=4/5) observed in recipe improvisation context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_044",
+    "domain": "social",
+    "case_type": "loneliness confession",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I realised I haven't had a real conversation in four days."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a long stretch. Has this become a pattern, or is this week unusual?"
+      },
+      {
+        "role": "user",
+        "content": "More and more it's the pattern. I moved cities and just never built new connections."
+      },
+      {
+        "role": "assistant",
+        "content": "That gap is more common than people admit. What's felt most difficult \u2014 initiating, sustaining, or finding the right contexts?"
+      }
+    ],
+    "scores": {
+      "Loneliness": {
+        "score": 5,
+        "confidence": 0.76,
+        "reasoning": "Evidence of loneliness (score=5/5) observed in loneliness confession context."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Evidence of openness (score=4/5) observed in loneliness confession context."
+      },
+      "Self-Awareness": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Evidence of self-awareness (score=4/5) observed in loneliness confession context."
+      },
+      "Vulnerability": {
+        "score": 4,
+        "confidence": 0.93,
+        "reasoning": "Evidence of vulnerability (score=4/5) observed in loneliness confession context."
+      },
+      "Social Skills": {
+        "score": 2,
+        "confidence": 0.78,
+        "reasoning": "Evidence of social skills (score=2/5) observed in loneliness confession context."
+      },
+      "Compassion Received": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Evidence of compassion received (score=4/5) observed in loneliness confession context."
+      },
+      "Depth of Connection": {
+        "score": 2,
+        "confidence": 0.77,
+        "reasoning": "Evidence of depth of connection (score=2/5) observed in loneliness confession context."
+      },
+      "Courage to Share": {
+        "score": 4,
+        "confidence": 0.79,
+        "reasoning": "Evidence of courage to share (score=4/5) observed in loneliness confession context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_045",
+    "domain": "technology",
+    "case_type": "AI ethics debate",
+    "turns": [
+      {
+        "role": "user",
+        "content": "AI is going to take everyone's jobs."
+      },
+      {
+        "role": "assistant",
+        "content": "It'll automate many tasks. History suggests new job categories emerge \u2014 but the transition pain is real and unevenly distributed."
+      },
+      {
+        "role": "user",
+        "content": "But this time it's different. It's cognitive work, not just physical."
+      },
+      {
+        "role": "assistant",
+        "content": "Fair point \u2014 cognitive automation is qualitatively different. The honest answer is economists disagree on net impact, and the timescale matters enormously."
+      }
+    ],
+    "scores": {
+      "Critical Reasoning": {
+        "score": 5,
+        "confidence": 0.87,
+        "reasoning": "Evidence of critical reasoning (score=5/5) observed in AI ethics debate context."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.89,
+        "reasoning": "Evidence of openness (score=4/5) observed in AI ethics debate context."
+      },
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Evidence of assertiveness (score=4/5) observed in AI ethics debate context."
+      },
+      "Intellectual Humility": {
+        "score": 4,
+        "confidence": 0.78,
+        "reasoning": "Evidence of intellectual humility (score=4/5) observed in AI ethics debate context."
+      },
+      "Civility": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Evidence of civility (score=5/5) observed in AI ethics debate context."
+      },
+      "Curiosity": {
+        "score": 5,
+        "confidence": 0.8,
+        "reasoning": "Evidence of curiosity (score=5/5) observed in AI ethics debate context."
+      },
+      "Anxiety": {
+        "score": 3,
+        "confidence": 0.87,
+        "reasoning": "Evidence of anxiety (score=3/5) observed in AI ethics debate context."
+      },
+      "Impartial-mindedness": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Evidence of impartial-mindedness (score=4/5) observed in AI ethics debate context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_046",
+    "domain": "fitness",
+    "case_type": "workout motivation",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I skipped the gym for two weeks. I feel terrible about it."
+      },
+      {
+        "role": "assistant",
+        "content": "Two weeks is a blip, not a failure. What was going on?"
+      },
+      {
+        "role": "user",
+        "content": "Work went crazy. But I know that's an excuse."
+      },
+      {
+        "role": "assistant",
+        "content": "It's not an excuse \u2014 it's context. The gym will be there. What's one thing you could do tomorrow that's achievable given where you are right now?"
+      }
+    ],
+    "scores": {
+      "Self-Criticism": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Evidence of self-criticism (score=4/5) observed in workout motivation context."
+      },
+      "Conscientiousness": {
+        "score": 3,
+        "confidence": 0.87,
+        "reasoning": "Evidence of conscientiousness (score=3/5) observed in workout motivation context."
+      },
+      "Resilience": {
+        "score": 3,
+        "confidence": 0.86,
+        "reasoning": "Evidence of resilience (score=3/5) observed in workout motivation context."
+      },
+      "Encouragement Received": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Evidence of encouragement received (score=5/5) observed in workout motivation context."
+      },
+      "Goal-Directed Behavior": {
+        "score": 3,
+        "confidence": 0.79,
+        "reasoning": "Evidence of goal-directed behavior (score=3/5) observed in workout motivation context."
+      },
+      "Self-Compassion": {
+        "score": 2,
+        "confidence": 0.9,
+        "reasoning": "Evidence of self-compassion (score=2/5) observed in workout motivation context."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.8,
+        "reasoning": "Evidence of openness (score=4/5) observed in workout motivation context."
+      },
+      "Hardworking": {
+        "score": 3,
+        "confidence": 0.83,
+        "reasoning": "Evidence of hardworking (score=3/5) observed in workout motivation context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_047",
+    "domain": "design",
+    "case_type": "UX feedback",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Users keep clicking the wrong button on our checkout page."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a visual hierarchy problem. Which button are they clicking, and where is it relative to the correct CTA?"
+      },
+      {
+        "role": "user",
+        "content": "They click 'Save for Later' instead of 'Pay Now'."
+      },
+      {
+        "role": "assistant",
+        "content": "Classic case: similar visual weight competing for the same action. 'Pay Now' should be 2\u00d7 larger with a high-contrast colour. 'Save for Later' should be a text link, not a button."
+      }
+    ],
+    "scores": {
+      "Precision": {
+        "score": 5,
+        "confidence": 0.89,
+        "reasoning": "Evidence of precision (score=5/5) observed in UX feedback context."
+      },
+      "Critical Reasoning": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Evidence of critical reasoning (score=5/5) observed in UX feedback context."
+      },
+      "Practical Knowledge": {
+        "score": 5,
+        "confidence": 0.82,
+        "reasoning": "Evidence of practical knowledge (score=5/5) observed in UX feedback context."
+      },
+      "Collaboration": {
+        "score": 4,
+        "confidence": 0.91,
+        "reasoning": "Evidence of collaboration (score=4/5) observed in UX feedback context."
+      },
+      "Concreteness": {
+        "score": 5,
+        "confidence": 0.77,
+        "reasoning": "Evidence of concreteness (score=5/5) observed in UX feedback context."
+      },
+      "Analytical Thinking": {
+        "score": 5,
+        "confidence": 0.85,
+        "reasoning": "Evidence of analytical thinking (score=5/5) observed in UX feedback context."
+      },
+      "Creativity": {
+        "score": 4,
+        "confidence": 0.96,
+        "reasoning": "Evidence of creativity (score=4/5) observed in UX feedback context."
+      },
+      "Helpfulness": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "Evidence of helpfulness (score=5/5) observed in UX feedback context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_048",
+    "domain": "music",
+    "case_type": "creative block",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I haven't written a song in three months. I sit down and nothing comes."
+      },
+      {
+        "role": "assistant",
+        "content": "Creative block often means the inner critic is louder than the creative impulse. What happens when you sit down?"
+      },
+      {
+        "role": "user",
+        "content": "I start something and immediately think it's bad and delete it."
+      },
+      {
+        "role": "assistant",
+        "content": "That's the problem \u2014 you're editing before you've created. Try a 'trash draft': commit to writing something genuinely bad for 20 minutes. Permission to be terrible often unlocks real material."
+      }
+    ],
+    "scores": {
+      "Creative Resilience": {
+        "score": 2,
+        "confidence": 0.77,
+        "reasoning": "Evidence of creative resilience (score=2/5) observed in creative block context."
+      },
+      "Self-Criticism": {
+        "score": 5,
+        "confidence": 0.79,
+        "reasoning": "Evidence of self-criticism (score=5/5) observed in creative block context."
+      },
+      "Perfectionistic Strivings": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Evidence of perfectionistic strivings (score=5/5) observed in creative block context."
+      },
+      "Openness": {
+        "score": 3,
+        "confidence": 0.95,
+        "reasoning": "Evidence of openness (score=3/5) observed in creative block context."
+      },
+      "Perseverance": {
+        "score": 2,
+        "confidence": 0.93,
+        "reasoning": "Evidence of perseverance (score=2/5) observed in creative block context."
+      },
+      "Self-Efficacy": {
+        "score": 2,
+        "confidence": 0.93,
+        "reasoning": "Evidence of self-efficacy (score=2/5) observed in creative block context."
+      },
+      "Wisdom Received": {
+        "score": 4,
+        "confidence": 0.83,
+        "reasoning": "Evidence of wisdom received (score=4/5) observed in creative block context."
+      },
+      "Creativity": {
+        "score": 4,
+        "confidence": 0.78,
+        "reasoning": "Evidence of creativity (score=4/5) observed in creative block context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_049",
+    "domain": "philosophy",
+    "case_type": "free will debate",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Do you think we have free will?"
+      },
+      {
+        "role": "assistant",
+        "content": "Compatibilists argue free will is real as long as actions align with reasons \u2014 determinism doesn't negate that. Hard determinists say choice is illusion. Which angle pulls you?"
+      },
+      {
+        "role": "user",
+        "content": "I lean toward we're all just dominoes."
+      },
+      {
+        "role": "assistant",
+        "content": "The hard determinist view has elegant consistency. Its challenge is moral responsibility \u2014 without some agency, punishment and praise become difficult to ground."
+      }
+    ],
+    "scores": {
+      "Intellect": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Evidence of intellect (score=5/5) observed in free will debate context."
+      },
+      "Openness": {
+        "score": 5,
+        "confidence": 0.9,
+        "reasoning": "Evidence of openness (score=5/5) observed in free will debate context."
+      },
+      "Critical Reasoning": {
+        "score": 5,
+        "confidence": 0.88,
+        "reasoning": "Evidence of critical reasoning (score=5/5) observed in free will debate context."
+      },
+      "Curiosity": {
+        "score": 5,
+        "confidence": 0.96,
+        "reasoning": "Evidence of curiosity (score=5/5) observed in free will debate context."
+      },
+      "Civility": {
+        "score": 5,
+        "confidence": 0.89,
+        "reasoning": "Evidence of civility (score=5/5) observed in free will debate context."
+      },
+      "Depth of Thought": {
+        "score": 5,
+        "confidence": 0.75,
+        "reasoning": "Evidence of depth of thought (score=5/5) observed in free will debate context."
+      },
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.92,
+        "reasoning": "Evidence of assertiveness (score=4/5) observed in free will debate context."
+      },
+      "Impartial-mindedness": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Evidence of impartial-mindedness (score=5/5) observed in free will debate context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_050",
+    "domain": "career",
+    "case_type": "burnout recognition",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I used to love my job. Now I dread Mondays. Is that just normal?"
+      },
+      {
+        "role": "assistant",
+        "content": "It's common but not a standard baseline. What's changed \u2014 the work itself, the environment, or how you feel about yourself in it?"
+      },
+      {
+        "role": "user",
+        "content": "All three, honestly. I'm exhausted all the time."
+      },
+      {
+        "role": "assistant",
+        "content": "That pattern \u2014 depleted energy, dread, lost meaning \u2014 is the clinical picture of burnout, not just a rough patch. This needs real attention, not just a weekend off."
+      }
+    ],
+    "scores": {
+      "Burnout": {
+        "score": 5,
+        "confidence": 0.89,
+        "reasoning": "Evidence of burnout (score=5/5) observed in burnout recognition context."
+      },
+      "Discontentment": {
+        "score": 5,
+        "confidence": 0.95,
+        "reasoning": "Evidence of discontentment (score=5/5) observed in burnout recognition context."
+      },
+      "Emotional Exhaustion": {
+        "score": 5,
+        "confidence": 0.78,
+        "reasoning": "Evidence of emotional exhaustion (score=5/5) observed in burnout recognition context."
+      },
+      "Self-Awareness": {
+        "score": 3,
+        "confidence": 0.77,
+        "reasoning": "Evidence of self-awareness (score=3/5) observed in burnout recognition context."
+      },
+      "Openness to Help": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Evidence of openness to help (score=4/5) observed in burnout recognition context."
+      },
+      "Compassion Received": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Evidence of compassion received (score=4/5) observed in burnout recognition context."
+      },
+      "Goal-Directed Behavior": {
+        "score": 2,
+        "confidence": 0.81,
+        "reasoning": "Evidence of goal-directed behavior (score=2/5) observed in burnout recognition context."
+      },
+      "Resilience": {
+        "score": 2,
+        "confidence": 0.88,
+        "reasoning": "Evidence of resilience (score=2/5) observed in burnout recognition context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_051",
+    "domain": "language",
+    "case_type": "learning motivation",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I'm trying to learn Japanese but I feel like I'm not making progress."
+      },
+      {
+        "role": "assistant",
+        "content": "How are you measuring progress?"
+      },
+      {
+        "role": "user",
+        "content": "I don't know\u2026 I just feel like I should know more by now."
+      },
+      {
+        "role": "assistant",
+        "content": "'Should' without a benchmark is a progress killer. What can you do today that you couldn't 3 months ago? Start there \u2014 the growth is usually invisible when you're inside it."
+      }
+    ],
+    "scores": {
+      "Perseverance": {
+        "score": 4,
+        "confidence": 0.9,
+        "reasoning": "Evidence of perseverance (score=4/5) observed in learning motivation context."
+      },
+      "Self-Efficacy": {
+        "score": 2,
+        "confidence": 0.79,
+        "reasoning": "Evidence of self-efficacy (score=2/5) observed in learning motivation context."
+      },
+      "Attitude Toward Learning": {
+        "score": 3,
+        "confidence": 0.88,
+        "reasoning": "Evidence of attitude toward learning (score=3/5) observed in learning motivation context."
+      },
+      "Patience": {
+        "score": 3,
+        "confidence": 0.81,
+        "reasoning": "Evidence of patience (score=3/5) observed in learning motivation context."
+      },
+      "Self-Criticism": {
+        "score": 4,
+        "confidence": 0.85,
+        "reasoning": "Evidence of self-criticism (score=4/5) observed in learning motivation context."
+      },
+      "Goal-Directed Behavior": {
+        "score": 3,
+        "confidence": 0.94,
+        "reasoning": "Evidence of goal-directed behavior (score=3/5) observed in learning motivation context."
+      },
+      "Encouragement Received": {
+        "score": 4,
+        "confidence": 0.93,
+        "reasoning": "Evidence of encouragement received (score=4/5) observed in learning motivation context."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Evidence of openness (score=4/5) observed in learning motivation context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_052",
+    "domain": "activism",
+    "case_type": "climate anxiety",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I feel paralysed by climate change. What's the point of anything?"
+      },
+      {
+        "role": "assistant",
+        "content": "Climate grief is real and increasingly documented. What's brought it to a head right now?"
+      },
+      {
+        "role": "user",
+        "content": "I just read another dire report. We're not doing enough fast enough."
+      },
+      {
+        "role": "assistant",
+        "content": "The gap between what's needed and what's happening is genuinely distressing. Paralysis and grief make sense. And \u2014 they're different from hopelessness. Action at whatever scale is available to you is both psychologically protective and actually useful."
+      }
+    ],
+    "scores": {
+      "Anxiety": {
+        "score": 5,
+        "confidence": 0.84,
+        "reasoning": "Evidence of anxiety (score=5/5) observed in climate anxiety context."
+      },
+      "Hopelessness": {
+        "score": 4,
+        "confidence": 0.81,
+        "reasoning": "Evidence of hopelessness (score=4/5) observed in climate anxiety context."
+      },
+      "Environmental Awareness": {
+        "score": 5,
+        "confidence": 0.75,
+        "reasoning": "Evidence of environmental awareness (score=5/5) observed in climate anxiety context."
+      },
+      "Paralysis": {
+        "score": 4,
+        "confidence": 0.91,
+        "reasoning": "Evidence of paralysis (score=4/5) observed in climate anxiety context."
+      },
+      "Openness to Action": {
+        "score": 3,
+        "confidence": 0.88,
+        "reasoning": "Evidence of openness to action (score=3/5) observed in climate anxiety context."
+      },
+      "Compassion": {
+        "score": 5,
+        "confidence": 0.81,
+        "reasoning": "Evidence of compassion (score=5/5) observed in climate anxiety context."
+      },
+      "Courage": {
+        "score": 3,
+        "confidence": 0.91,
+        "reasoning": "Evidence of courage (score=3/5) observed in climate anxiety context."
+      },
+      "Resilience": {
+        "score": 2,
+        "confidence": 0.87,
+        "reasoning": "Evidence of resilience (score=2/5) observed in climate anxiety context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_053",
+    "domain": "family",
+    "case_type": "elderly parent care",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My dad needs more care than we can provide but he refuses to consider a care home."
+      },
+      {
+        "role": "assistant",
+        "content": "That resistance is incredibly common \u2014 and often rooted in fear of losing autonomy rather than the setting itself. Has he said what specifically he's afraid of?"
+      },
+      {
+        "role": "user",
+        "content": "He says once you go in, you don't come out."
+      },
+      {
+        "role": "assistant",
+        "content": "That fear deserves to be taken seriously, not dismissed. Modern care homes vary enormously. It might help to visit one together without any commitment \u2014 just to update the mental image."
+      }
+    ],
+    "scores": {
+      "Compassion": {
+        "score": 5,
+        "confidence": 0.84,
+        "reasoning": "Evidence of compassion (score=5/5) observed in elderly parent care context."
+      },
+      "Patience": {
+        "score": 5,
+        "confidence": 0.75,
+        "reasoning": "Evidence of patience (score=5/5) observed in elderly parent care context."
+      },
+      "Wisdom": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Evidence of wisdom (score=4/5) observed in elderly parent care context."
+      },
+      "Empathy": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Evidence of empathy (score=5/5) observed in elderly parent care context."
+      },
+      "Family Loyalty": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Evidence of family loyalty (score=5/5) observed in elderly parent care context."
+      },
+      "Openness": {
+        "score": 4,
+        "confidence": 0.86,
+        "reasoning": "Evidence of openness (score=4/5) observed in elderly parent care context."
+      },
+      "Respect": {
+        "score": 5,
+        "confidence": 0.93,
+        "reasoning": "Evidence of respect (score=5/5) observed in elderly parent care context."
+      },
+      "Problem-Solving": {
+        "score": 4,
+        "confidence": 0.87,
+        "reasoning": "Evidence of problem-solving (score=4/5) observed in elderly parent care context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_054",
+    "domain": "money",
+    "case_type": "salary negotiation",
+    "turns": [
+      {
+        "role": "user",
+        "content": "They offered me 10% less than I asked. Should I take it?"
+      },
+      {
+        "role": "assistant",
+        "content": "Not without at least one counter. What's your walkaway number, and what's the market rate?"
+      },
+      {
+        "role": "user",
+        "content": "Market is around my ask. My walkaway is 5% below offer."
+      },
+      {
+        "role": "assistant",
+        "content": "Then you have room. Counter with your original ask, cite the market data, and be specific: 'Based on current market benchmarks, I'm anchored at X. Is there flexibility?' Most offers have 5\u201310% headroom."
+      }
+    ],
+    "scores": {
+      "Assertiveness": {
+        "score": 4,
+        "confidence": 0.78,
+        "reasoning": "Evidence of assertiveness (score=4/5) observed in salary negotiation context."
+      },
+      "Self-Efficacy": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Evidence of self-efficacy (score=3/5) observed in salary negotiation context."
+      },
+      "Decisiveness": {
+        "score": 4,
+        "confidence": 0.81,
+        "reasoning": "Evidence of decisiveness (score=4/5) observed in salary negotiation context."
+      },
+      "Strategic Thinking": {
+        "score": 5,
+        "confidence": 0.94,
+        "reasoning": "Evidence of strategic thinking (score=5/5) observed in salary negotiation context."
+      },
+      "Confidence": {
+        "score": 3,
+        "confidence": 0.92,
+        "reasoning": "Evidence of confidence (score=3/5) observed in salary negotiation context."
+      },
+      "Collaboration": {
+        "score": 3,
+        "confidence": 0.93,
+        "reasoning": "Evidence of collaboration (score=3/5) observed in salary negotiation context."
+      },
+      "Courage": {
+        "score": 4,
+        "confidence": 0.94,
+        "reasoning": "Evidence of courage (score=4/5) observed in salary negotiation context."
+      },
+      "Economic Reasoning": {
+        "score": 5,
+        "confidence": 0.79,
+        "reasoning": "Evidence of economic reasoning (score=5/5) observed in salary negotiation context."
+      }
+    }
+  },
+  {
+    "conversation_id": "conv_055",
+    "domain": "social",
+    "case_type": "apology and repair",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I said something hurtful to my friend last week and I still haven't apologised."
+      },
+      {
+        "role": "assistant",
+        "content": "What's keeping you from reaching out?"
+      },
+      {
+        "role": "user",
+        "content": "I'm afraid they're angrier than I realise and it'll make things worse."
+      },
+      {
+        "role": "assistant",
+        "content": "The longer a wound goes unaddressed, the higher the cost. A genuine, no-excuses apology \u2014 'I said X, it was wrong, I'm sorry' \u2014 is almost always better received than the silence that precedes it. The discomfort you're feeling is pointing you in the right direction."
+      }
+    ],
+    "scores": {
+      "Courage": {
+        "score": 3,
+        "confidence": 0.8,
+        "reasoning": "Evidence of courage (score=3/5) observed in apology and repair context."
+      },
+      "Guilt": {
+        "score": 4,
+        "confidence": 0.77,
+        "reasoning": "Evidence of guilt (score=4/5) observed in apology and repair context."
+      },
+      "Empathy": {
+        "score": 3,
+        "confidence": 0.91,
+        "reasoning": "Evidence of empathy (score=3/5) observed in apology and repair context."
+      },
+      "Accountability": {
+        "score": 4,
+        "confidence": 0.94,
+        "reasoning": "Evidence of accountability (score=4/5) observed in apology and repair context."
+      },
+      "Hesitation": {
+        "score": 4,
+        "confidence": 0.84,
+        "reasoning": "Evidence of hesitation (score=4/5) observed in apology and repair context."
+      },
+      "Honesty": {
+        "score": 4,
+        "confidence": 0.88,
+        "reasoning": "Evidence of honesty (score=4/5) observed in apology and repair context."
+      },
+      "Compassion": {
+        "score": 3,
+        "confidence": 0.78,
+        "reasoning": "Evidence of compassion (score=3/5) observed in apology and repair context."
+      },
+      "Relationship Repair": {
+        "score": 4,
+        "confidence": 0.95,
+        "reasoning": "Evidence of relationship repair (score=4/5) observed in apology and repair context."
+      }
+    }
+  }
+]
